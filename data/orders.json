@@ -1,0 +1,45 @@
+[
+  {
+    "id": "GVW-03ZKFS8",
+    "createdAt": "2026-04-26T09:13:49.014Z",
+    "status": "paid",
+    "customerEmail": "ranjinic2003@gmail.com",
+    "customerName": "Ranjini C",
+    "phone": "1234567890",
+    "shippingAddress": "sdc",
+    "city": "s",
+    "state": "s",
+    "zip": "s",
+    "country": "India",
+    "items": [
+      {
+        "productId": "1",
+        "name": "Gold-Plated Stackable Bangles — Set of 6",
+        "quantity": 1,
+        "priceEach": 42.99
+      },
+      {
+        "productId": "33",
+        "name": "Mini Evening Clutch with Chain",
+        "quantity": 4,
+        "priceEach": 52
+      },
+      {
+        "productId": "2",
+        "name": "Kundan-Inspired Statement Bangle",
+        "quantity": 4,
+        "priceEach": 56
+      },
+      {
+        "productId": "20",
+        "name": "Classic Leather-Strap Analog Watch",
+        "quantity": 1,
+        "priceEach": 7844
+      }
+    ],
+    "subtotal": 8318.99,
+    "shipping": 99,
+    "tax": 1497.4181999999998,
+    "total": 9915.4082
+  }
+]
